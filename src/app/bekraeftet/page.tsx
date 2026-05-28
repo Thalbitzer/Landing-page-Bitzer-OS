@@ -54,12 +54,12 @@ export default function ConfirmationPage() {
       {/* Reassurance */}
       <section className="px-6 py-12">
         <div className="max-w-xl mx-auto bg-gray-50 rounded-2xl p-8">
-          <h2 className="text-lg font-bold mb-5">Inden mødet — tre ting du bør vide</h2>
+          <h2 className="text-lg font-bold mb-5">Inden mødet. Tre ting du bør vide</h2>
           <ul className="space-y-4">
             {[
               { title: 'Ingen salgspres.', body: 'Gennemgangen er informativ. Vi evaluerer hinanden.' },
               { title: 'Det er gratis.', body: '20 minutter af din tid. Ingen fakturaer for gennemgangen.' },
-              { title: 'Du er allerede kvalificeret.', body: 'Vi inviterer kun klinikker der matcher vores kriterier — du er et af dem.' },
+              { title: 'Du er allerede kvalificeret.', body: 'Vi inviterer kun klinikker der matcher vores kriterier. Du er et af dem.' },
             ].map((item) => (
               <li key={item.title} className="flex gap-3 items-start">
                 <span className="mt-1 flex-shrink-0 w-5 h-5 bg-green-100 rounded-full flex items-center justify-center">

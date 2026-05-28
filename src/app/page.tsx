@@ -9,7 +9,7 @@ export default function OptInPage() {
             Specifikt bygget til tandlægeklinikker i Danmark
           </p>
           <h1 className="text-3xl md:text-5xl font-extrabold leading-tight mb-6">
-            Vi fylder din kalender med nye patienter — du betaler kun for dem, der møder op.
+            Vi fylder din kalender med nye patienter. Du betaler kun for dem, der møder op.
           </h1>
           <p className="text-brand-100 text-lg md:text-xl mb-10">
             Ingen opstart. Ingen binding. Du betaler 400–800 kr. per patient der faktisk møder op.
@@ -57,7 +57,7 @@ export default function OptInPage() {
                 <span className="text-brand-700 font-bold text-lg">3</span>
               </div>
               <h3 className="font-semibold text-lg mb-2">Du betaler kun for fremmøde</h3>
-              <p className="text-gray-600 text-sm">400–800 kr. per patient der møder op. Møder de ikke op — betaler du ingenting.</p>
+              <p className="text-gray-600 text-sm">400–800 kr. per patient der møder op. Møder de ikke op, betaler du ingenting.</p>
             </div>
           </div>
         </div>
