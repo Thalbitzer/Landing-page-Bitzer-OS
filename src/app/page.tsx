@@ -18,7 +18,7 @@ export default function OptInPage() {
           {/* Tally form embed — replace tly-KBbdZ3wxZSEewGfcYSBDJIZtNvZSALRY with your actual Tally form ID */}
           <div className="bg-white rounded-2xl p-6 md:p-8 text-left shadow-xl">
             <h2 className="text-gray-900 text-xl font-bold mb-2">Book en gratis gennemgang</h2>
-            <p className="text-gray-500 text-sm mb-6">20 minutter. Vi gennemgår dit potentiale og er ærlige, hvis det ikke er et godt match.</p>
+            <p className="text-gray-500 text-sm mb-6">20 minutters snak, hvor vi uforpligtet gennemgår potencialet for et samarbejde.</p>
             <iframe
               src="https://tally.so/embed/68poZ5?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
               loading="lazy"
